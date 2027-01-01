@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Dave 👋</h1>
 
-<p align="center">Building <a href="https://smuk.ai">SMUK AI</a> · <a href="https://serf.land">Serf Land</a> · <a href="https://site.rehab">Site Rehab</a></p>
+<p align="center">Building <a href="https://smuk.ai">SMUK AI</a> · <a href="https://site.rehab">Site Rehab</a></p>
 
 <!-- 3D contribution calendar — .github/workflows/profile-3d.yml. Other variants in profile-3d-contrib/: green, season, night-view, night-green, gitblock -->
 <p align="center">
